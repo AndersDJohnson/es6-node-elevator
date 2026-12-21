@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/AndersDJohnson/es6-node-elevator#readme",
   "dependencies": {
-    "glob": "^5.0.14",
-    "lodash": "^3.10.1"
+    "glob": "^15.0.9",
+    "lodash": "^4.18.1"
   }
 }
